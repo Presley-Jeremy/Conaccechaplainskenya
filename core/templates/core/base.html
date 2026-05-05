@@ -1,0 +1,108 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connace Chaplains Kenya</title>
+
+    <link href="{% static 'css/dist/styles.css' %}" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+
+<nav class="bg-white/95 backdrop-blur shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="/" class="text-2xl font-extrabold text-blue-950">
+            Connace Chaplains Kenya
+        </a>
+
+        <div class="hidden md:flex space-x-6 font-medium text-slate-700 items-center">
+            <a href="/" class="hover:text-blue-700 transition">Home</a>
+            <a href="/about/" class="hover:text-blue-700 transition">About</a>
+            <a href="/activities/" class="hover:text-blue-700 transition">Activities</a>
+            <a href="/gallery/" class="hover:text-blue-700 transition">Gallery</a>
+            <a href="/blog/" class="hover:text-blue-700 transition">Blog</a>
+            <a href="/contact/" class="hover:text-blue-700 transition">Contact</a>
+            <a href="#donate" class="bg-blue-900 text-white px-5 py-2 rounded-full hover:bg-blue-800 transition">
+                Donate
+            </a>
+        </div>
+
+        <button id="menu-btn" class="md:hidden text-blue-950 text-3xl font-bold">
+            ☰
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-6 py-4 space-y-4 font-medium">
+        <a href="/" class="block hover:text-blue-700">Home</a>
+        <a href="/about/" class="block hover:text-blue-700">About</a>
+        <a href="/activities/" class="block hover:text-blue-700">Activities</a>
+        <a href="/gallery/" class="block hover:text-blue-700">Gallery</a>
+        <a href="/blog/" class="block hover:text-blue-700">Blog</a>
+        <a href="/contact/" class="block hover:text-blue-700">Contact</a>
+        <a href="#donate" class="block bg-blue-900 text-white text-center px-5 py-3 rounded-full">
+            Donate
+        </a>
+    </div>
+</nav>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer class="bg-blue-950 text-white mt-20">
+    <div class="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-8">
+        <div>
+            <h3 class="text-xl font-bold">Connace Chaplains Kenya</h3>
+            <p class="text-sm text-blue-100 mt-3">
+                Serving communities with compassion, faith, counseling, and hope.
+            </p>
+        </div>
+
+        <div>
+            <h4 class="font-semibold mb-3">Quick Links</h4>
+            <div class="space-y-2 text-sm text-blue-100">
+                <p><a href="/about/" class="hover:text-white">About Us</a></p>
+                <p><a href="/activities/" class="hover:text-white">Activities</a></p>
+                <p><a href="/gallery/" class="hover:text-white">Gallery</a></p>
+                <p><a href="/blog/" class="hover:text-white">Blog</a></p>
+            </div>
+        </div>
+
+        <div>
+            <h4 class="font-semibold mb-3">Support the Mission</h4>
+            <p class="text-sm text-blue-100">
+                Help us continue serving individuals, families, and communities across Kenya.
+            </p>
+            <a href="#donate" class="inline-block mt-4 bg-white text-blue-950 px-5 py-2 rounded-full font-semibold hover:bg-blue-100 transition">
+                Donate
+            </a>
+        </div>
+    </div>
+
+    <div class="border-t border-blue-800 text-center py-4 text-sm text-blue-200">
+        © 2026 Connace Chaplains Kenya. All rights reserved. Proudly made and managed by VAAZII and SAJJADTECH
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init({
+        duration: 900,
+        once: true,
+        offset: 80
+    });
+
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', function () {
+        mobileMenu.classList.toggle('hidden');
+    });
+</script>
+
+</body>
+</html>
