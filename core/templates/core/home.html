@@ -7,134 +7,148 @@
     <div class="absolute inset-0 bg-cover bg-center scale-105"
          style="background-image: url('{% static 'images/hero-bg.jpg' %}');">
     </div>
-
-    <div class="absolute inset-0 bg-gradient-to-r from-blue-950/95 via-blue-950/80 to-blue-900/50"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-950 via-blue-950/90 to-blue-900/60"></div>
 
     <div class="relative max-w-7xl mx-auto px-6 py-28">
         <div class="max-w-4xl" data-aos="fade-right">
-            <p class="uppercase tracking-[0.25em] text-blue-200 font-semibold mb-5">
-                Compassion • Faith • Hope
+            <p class="uppercase tracking-[0.3em] text-blue-200 font-bold mb-5">
+                International Humanitarian & Chaplaincy Organization
             </p>
 
             <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
-                Restoring Hope.<br>
-                Serving People.<br>
-                Strengthening Communities.
+                Serving Humanity.<br>
+                Advancing Peace.<br>
+                Restoring Hope.
             </h1>
 
             <p class="mt-7 text-xl text-blue-100 leading-8 max-w-3xl">
-                Connace Chaplains Kenya provides chaplaincy, counseling, outreach, and spiritual care for individuals, families, and communities across Kenya.
+                CONACCE Chaplains Global Corporation Kenya provides chaplaincy care, counseling, humanitarian support, peacebuilding, and community transformation across Kenya and East Africa.
             </p>
 
             <div class="mt-10 flex flex-wrap gap-4">
-                <a href="#donate" class="bg-white text-blue-950 px-8 py-4 rounded-full font-bold hover:bg-blue-100 transition shadow-lg">
-                    Donate
+                <a href="{% url 'about' %}" class="bg-white text-blue-950 px-8 py-4 rounded-full font-bold hover:bg-blue-100 transition shadow-lg">
+                    Learn About Us
                 </a>
 
-                <a href="/activities/" class="border border-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-blue-950 transition">
-                    See Our Work
+                <a href="{% url 'contact' %}" class="border border-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-blue-950 transition">
+                    Partner With Us
                 </a>
             </div>
         </div>
     </div>
 </section>
 
-<section class="max-w-7xl mx-auto px-6 py-20">
-    <div class="grid lg:grid-cols-2 gap-12 items-center">
+<section class="bg-white py-16">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-6">
+        <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 shadow-sm">
+            <p class="text-4xl font-extrabold text-blue-950">UN</p>
+            <p class="mt-2 font-bold text-blue-900">ECOSOC Status</p>
+            <p class="text-slate-600 mt-2 text-sm">Special Consultative Status recognition.</p>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 shadow-sm">
+            <p class="text-4xl font-extrabold text-blue-950">SDGs</p>
+            <p class="mt-2 font-bold text-blue-900">Global Alignment</p>
+            <p class="text-slate-600 mt-2 text-sm">Supporting sustainable development goals.</p>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 shadow-sm">
+            <p class="text-4xl font-extrabold text-blue-950">KE</p>
+            <p class="mt-2 font-bold text-blue-900">Kenya Chapter</p>
+            <p class="text-slate-600 mt-2 text-sm">Serving Kenya and East Africa.</p>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 shadow-sm">
+            <p class="text-4xl font-extrabold text-blue-950">Care</p>
+            <p class="mt-2 font-bold text-blue-900">Humanitarian Mission</p>
+            <p class="text-slate-600 mt-2 text-sm">Faith, counseling, and community support.</p>
+        </div>
+    </div>
+</section>
+
+<section class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
         <div data-aos="fade-right">
-            <p class="text-blue-700 font-semibold uppercase tracking-wide">Who We Are</p>
-            <h2 class="text-4xl font-bold text-blue-950 mt-3">Care that meets people where they are.</h2>
-            <p class="mt-5 text-lg text-slate-600 leading-8">
-                We exist to bring emotional, spiritual, and practical support to people facing difficult seasons. Through chaplaincy, counseling, outreach, and community service, we help restore hope and dignity.
+            <p class="text-blue-700 font-bold uppercase tracking-wide">About CONACCE Kenya</p>
+            <h2 class="text-4xl md:text-5xl font-extrabold text-blue-950 mt-3">
+                A national representation of a global chaplaincy mission.
+            </h2>
+            <p class="mt-6 text-lg text-slate-600 leading-8">
+                CONACCE Chaplains Global Corporation Kenya is mandated to implement the global mission within Kenya and the broader East African region through chaplaincy training, humanitarian assistance, counseling, rehabilitation, peacebuilding, and community outreach.
             </p>
         </div>
 
-        <div class="grid sm:grid-cols-2 gap-5" data-aos="fade-left">
-            <div class="bg-white p-6 rounded-2xl shadow">
-                <p class="text-4xl font-extrabold text-blue-900">01</p>
-                <h3 class="text-xl font-bold text-blue-950 mt-3">Chaplaincy Care</h3>
-                <p class="mt-3 text-slate-600">Spiritual support, prayer, and compassionate presence.</p>
-            </div>
+        <div class="bg-blue-950 text-white p-8 md:p-10 rounded-[2rem] shadow-xl" data-aos="fade-left">
+            <h3 class="text-2xl font-bold">Our Mission</h3>
+            <p class="mt-5 text-blue-100 leading-8">
+                To serve humanity by providing spiritual and emotional care, humanitarian aid, professional chaplaincy training, peacebuilding, and community transformation.
+            </p>
 
-            <div class="bg-white p-6 rounded-2xl shadow">
-                <p class="text-4xl font-extrabold text-blue-900">02</p>
-                <h3 class="text-xl font-bold text-blue-950 mt-3">Counseling</h3>
-                <p class="mt-3 text-slate-600">Guidance and emotional support for individuals and families.</p>
-            </div>
-
-            <div class="bg-white p-6 rounded-2xl shadow">
-                <p class="text-4xl font-extrabold text-blue-900">03</p>
-                <h3 class="text-xl font-bold text-blue-950 mt-3">Outreach</h3>
-                <p class="mt-3 text-slate-600">Serving communities through practical care and connection.</p>
-            </div>
-
-            <div class="bg-white p-6 rounded-2xl shadow">
-                <p class="text-4xl font-extrabold text-blue-900">04</p>
-                <h3 class="text-xl font-bold text-blue-950 mt-3">Hope</h3>
-                <p class="mt-3 text-slate-600">Encouraging people through faith, compassion, and service.</p>
+            <div class="grid sm:grid-cols-2 gap-4 mt-8">
+                <div class="bg-white/10 p-5 rounded-2xl">Spiritual Care</div>
+                <div class="bg-white/10 p-5 rounded-2xl">Humanitarian Aid</div>
+                <div class="bg-white/10 p-5 rounded-2xl">Chaplaincy Training</div>
+                <div class="bg-white/10 p-5 rounded-2xl">Peacebuilding</div>
             </div>
         </div>
     </div>
 </section>
 
 <section class="bg-blue-950 text-white py-20">
-    <div class="max-w-7xl mx-auto px-6 text-center" data-aos="fade-up">
-        <h2 class="text-4xl font-bold">Our Mission</h2>
-        <p class="mt-5 max-w-3xl mx-auto text-lg text-blue-100 leading-8">
-            To serve communities with compassion, faith, counseling, chaplaincy care, and practical outreach that brings hope and support to people in need.
-        </p>
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto" data-aos="fade-up">
+            <p class="text-blue-200 font-bold uppercase tracking-wide">Our Core Work</p>
+            <h2 class="text-4xl md:text-5xl font-extrabold mt-3">Serving communities with dignity and care.</h2>
+        </div>
 
-        <div class="grid md:grid-cols-3 gap-8 mt-14 text-left">
-            <div class="bg-white/10 p-8 rounded-2xl border border-white/10 hover:bg-white/15 transition" data-aos="zoom-in">
-                <h3 class="text-xl font-bold">Community Support</h3>
-                <p class="mt-4 text-blue-100 leading-7">Walking alongside individuals and families through life’s challenges with compassion and care.</p>
+        <div class="grid md:grid-cols-4 gap-6 mt-14">
+            <div class="bg-white/10 p-7 rounded-3xl border border-white/10">
+                <h3 class="text-xl font-bold">Chaplaincy Training</h3>
+                <p class="mt-4 text-blue-100 leading-7">Training and equipping chaplains for ethical and compassionate service.</p>
             </div>
 
-            <div class="bg-white/10 p-8 rounded-2xl border border-white/10 hover:bg-white/15 transition" data-aos="zoom-in" data-aos-delay="100">
-                <h3 class="text-xl font-bold">Spiritual Care</h3>
-                <p class="mt-4 text-blue-100 leading-7">Providing faith-based encouragement, prayer, and guidance for healing and strength.</p>
+            <div class="bg-white/10 p-7 rounded-3xl border border-white/10">
+                <h3 class="text-xl font-bold">Humanitarian Outreach</h3>
+                <p class="mt-4 text-blue-100 leading-7">Providing practical support to vulnerable individuals and communities.</p>
             </div>
 
-            <div class="bg-white/10 p-8 rounded-2xl border border-white/10 hover:bg-white/15 transition" data-aos="zoom-in" data-aos-delay="200">
-                <h3 class="text-xl font-bold">Outreach Programs</h3>
-                <p class="mt-4 text-blue-100 leading-7">Engaging communities through impactful outreach, visits, and life-changing initiatives.</p>
+            <div class="bg-white/10 p-7 rounded-3xl border border-white/10">
+                <h3 class="text-xl font-bold">Counseling</h3>
+                <p class="mt-4 text-blue-100 leading-7">Offering emotional, spiritual, and rehabilitation support.</p>
+            </div>
+
+            <div class="bg-white/10 p-7 rounded-3xl border border-white/10">
+                <h3 class="text-xl font-bold">Peacebuilding</h3>
+                <p class="mt-4 text-blue-100 leading-7">Promoting conflict resolution, moral leadership, and social resilience.</p>
             </div>
         </div>
     </div>
 </section>
 
-<section class="bg-slate-100 py-20">
+<section class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-6">
-        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6" data-aos="fade-up">
-            <div>
-                <p class="text-blue-700 font-semibold uppercase tracking-wide">Latest Updates</p>
-                <h2 class="text-4xl font-bold text-blue-950 mt-3">News and Stories</h2>
-                <p class="mt-4 text-slate-600">Stay informed about our latest activities and insights.</p>
-            </div>
-
-            <a href="/blog/" class="text-blue-800 font-bold hover:underline">
-                View All Posts →
-            </a>
+        <div class="text-center" data-aos="fade-up">
+            <p class="text-blue-700 font-bold uppercase tracking-wide">Latest Updates</p>
+            <h2 class="text-4xl font-extrabold text-blue-950 mt-3">News and Stories</h2>
         </div>
 
         <div class="grid md:grid-cols-3 gap-8 mt-12">
             {% for post in recent_posts %}
-            <div class="bg-white rounded-2xl shadow hover:shadow-xl overflow-hidden transition" data-aos="fade-up">
+            <div class="bg-white border border-slate-200 rounded-3xl shadow-sm hover:shadow-xl overflow-hidden transition" data-aos="fade-up">
                 {% if post.image %}
                 <img src="{{ post.image.url }}" class="w-full h-56 object-cover" alt="{{ post.title }}">
                 {% endif %}
 
-                <div class="p-6">
-                    <h3 class="text-xl font-bold text-blue-900">{{ post.title }}</h3>
+                <div class="p-7">
+                    <h3 class="text-xl font-bold text-blue-950">{{ post.title }}</h3>
                     <p class="mt-3 text-slate-600">{{ post.excerpt }}</p>
-
-                    <a href="{% url 'blog_detail' post.slug %}" class="inline-block mt-5 text-blue-700 font-semibold hover:underline">
+                    <a href="{% url 'blog_detail' post.slug %}" class="inline-block mt-5 text-blue-800 font-bold hover:underline">
                         Read More →
                     </a>
                 </div>
             </div>
             {% empty %}
-            <div class="col-span-3 bg-white p-8 rounded-2xl shadow text-center">
+            <div class="col-span-3 bg-slate-50 p-8 rounded-3xl text-center">
                 <p class="text-slate-600">No blog posts yet.</p>
             </div>
             {% endfor %}
@@ -142,40 +156,14 @@
     </div>
 </section>
 
-<section id="donate" class="bg-white py-20">
-    <div class="max-w-6xl mx-auto px-6">
-        <div class="grid lg:grid-cols-2 gap-10 items-center">
-            <div data-aos="fade-right">
-                <p class="text-blue-700 font-semibold uppercase tracking-wide">Support Our Work</p>
-                <h2 class="text-4xl font-bold text-blue-950 mt-3">Help us serve more communities.</h2>
-                <p class="mt-5 text-lg text-slate-600 leading-8">
-                    Your donation helps provide chaplaincy care, counseling, outreach, and community support to people who need hope and encouragement.
-                </p>
-            </div>
-
-            <div class="bg-blue-950 text-white p-8 rounded-3xl shadow-xl" data-aos="fade-left">
-                <h3 class="text-2xl font-bold">Make a Donation</h3>
-                <p class="mt-4 text-blue-100">
-                    We will Replace the button link with our real Zeffy, PayPal, M-Pesa, or donation link when ready.
-                </p>
-
-                <a href="#"
-                   class="inline-block mt-8 bg-white text-blue-950 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-100 transition shadow-lg">
-                    Donate Now
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
-
 <section class="bg-blue-900 text-white py-20">
     <div class="max-w-4xl mx-auto px-6 text-center" data-aos="fade-up">
-        <h2 class="text-4xl font-bold">Partner With Connace Chaplains Kenya</h2>
+        <h2 class="text-4xl md:text-5xl font-extrabold">Partner With CONACCE Chaplains Kenya</h2>
         <p class="mt-6 text-lg text-blue-100">
-            Join us in bringing hope, care, and transformation to communities across Kenya.
+            Join us in advancing peace, compassion, humanitarian service, and community transformation.
         </p>
 
-        <a href="/contact/" class="inline-block mt-8 bg-white text-blue-900 px-8 py-3 rounded-full font-semibold hover:bg-blue-100 transition shadow">
+        <a href="{% url 'contact' %}" class="inline-block mt-8 bg-white text-blue-950 px-8 py-4 rounded-full font-bold hover:bg-blue-100 transition shadow">
             Contact Us
         </a>
     </div>
