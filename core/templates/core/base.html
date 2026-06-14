@@ -10,47 +10,60 @@
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 </head>
 
-<body class="bg-slate-50 text-slate-900">
+<body class="bg-sky-50 text-slate-900">
 
-<nav class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+<nav class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-[#B8860B]/30 shadow-sm">
     <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-        <a href="{% url 'home' %}" class="flex flex-col leading-tight">
-            <span class="text-xl md:text-2xl font-extrabold text-blue-950">CONACCE Chaplains</span>
-            <span class="text-xs tracking-[0.25em] text-blue-700 uppercase">Kenya</span>
+
+        <a href="{% url 'home' %}" class="flex items-center gap-3">
+            <img
+                src="{% static 'images/logo.png' %}"
+                alt="CONACCE Chaplains Kenya Logo"
+                class="w-14 h-14 object-contain"
+            >
+
+            <div class="flex flex-col leading-tight">
+                <span class="text-xl md:text-2xl font-extrabold text-black">
+                    CONACCE Chaplains
+                </span>
+                <span class="text-xs tracking-[0.25em] text-[#B8860B] uppercase font-bold">
+                    Kenya
+                </span>
+            </div>
         </a>
 
         <div class="hidden lg:flex items-center gap-7 font-semibold text-sm text-slate-700">
-            <a href="{% url 'home' %}" class="hover:text-blue-800">Home</a>
-            <a href="{% url 'about' %}" class="hover:text-blue-800">About</a>
-            <a href="{% url 'activities' %}" class="hover:text-blue-800">Activities</a>
-            <a href="{% url 'gallery' %}" class="hover:text-blue-800">Gallery</a>
-            <a href="{% url 'blog' %}" class="hover:text-blue-800">Blog</a>
-            <a href="{% url 'contact' %}" class="hover:text-blue-800">Contact</a>
+            <a href="{% url 'home' %}" class="hover:text-sky-700 transition">Home</a>
+            <a href="{% url 'about' %}" class="hover:text-sky-700 transition">About</a>
+            <a href="{% url 'activities' %}" class="hover:text-sky-700 transition">Activities</a>
+            <a href="{% url 'gallery' %}" class="hover:text-sky-700 transition">Gallery</a>
+            <a href="{% url 'blog' %}" class="hover:text-sky-700 transition">Blog</a>
+            <a href="{% url 'contact' %}" class="hover:text-sky-700 transition">Contact</a>
 
             <a href="{% url 'contact' %}"
-               class="bg-blue-950 text-white px-5 py-2.5 rounded-full hover:bg-blue-800 transition shadow">
-                Partner With Us
+               class="bg-red-700 text-white px-5 py-2.5 rounded-full hover:bg-red-800 transition shadow">
+                DONATE NOW
             </a>
         </div>
 
-        <button id="menu-btn" class="lg:hidden text-blue-950 text-3xl font-bold">
+        <button id="menu-btn" class="lg:hidden text-black text-3xl font-bold">
             ☰
         </button>
     </div>
 
     <div id="mobile-menu"
-         class="hidden lg:hidden bg-white border-t border-slate-200 px-6 py-5 space-y-4 font-semibold">
+         class="hidden lg:hidden bg-white border-t border-[#B8860B]/30 px-6 py-5 space-y-4 font-semibold text-slate-700">
 
-        <a href="{% url 'home' %}" class="block">Home</a>
-        <a href="{% url 'about' %}" class="block">About</a>
-        <a href="{% url 'activities' %}" class="block">Activities</a>
-        <a href="{% url 'gallery' %}" class="block">Gallery</a>
-        <a href="{% url 'blog' %}" class="block">Blog</a>
-        <a href="{% url 'contact' %}" class="block">Contact</a>
+        <a href="{% url 'home' %}" class="block hover:text-sky-700">Home</a>
+        <a href="{% url 'about' %}" class="block hover:text-sky-700">About</a>
+        <a href="{% url 'activities' %}" class="block hover:text-sky-700">Activities</a>
+        <a href="{% url 'gallery' %}" class="block hover:text-sky-700">Gallery</a>
+        <a href="{% url 'blog' %}" class="block hover:text-sky-700">Blog</a>
+        <a href="{% url 'contact' %}" class="block hover:text-sky-700">Contact</a>
 
         <a href="{% url 'contact' %}"
-           class="block bg-blue-950 text-white text-center px-5 py-3 rounded-full">
-            Partner With Us
+           class="block bg-red-700 text-white text-center px-5 py-3 rounded-full hover:bg-red-800 transition">
+            DONATE NOW
         </a>
     </div>
 </nav>
@@ -59,26 +72,45 @@
     {% block content %}
     {% endblock %}
 </main>
+<footer class="bg-black text-white">
 
-<footer class="bg-blue-950 text-white">
+    <div class="max-w-7xl mx-auto px-6 py-14 grid md:grid-cols-4 gap-10 items-start">
 
-    <div class="max-w-7xl mx-auto px-6 py-14 grid md:grid-cols-4 gap-10">
-
+        <!-- LEFT SIDE -->
         <div class="md:col-span-2">
-            <h3 class="text-2xl font-extrabold">CONACCE Chaplains Kenya</h3>
 
-            <p class="text-blue-100 mt-4 leading-7 max-w-xl">
+            <div class="flex items-center gap-4">
+                <img
+                    src="{% static 'images/logo.png' %}"
+                    alt="CONACCE Chaplains Kenya Logo"
+                    class="w-16 h-16 object-contain"
+                >
+
+                <div>
+                    <h3 class="text-2xl font-extrabold text-white">
+                        CONACCE Chaplains Kenya
+                    </h3>
+
+                    <p class="text-[#B8860B] text-sm uppercase tracking-widest font-semibold">
+                        Humanitarian • Chaplaincy • Peacebuilding
+                    </p>
+                </div>
+            </div>
+
+            <div class="w-24 h-1 bg-[#B8860B] mt-5 rounded-full"></div>
+
+            <p class="text-white/80 mt-5 leading-7 max-w-xl">
                 Serving humanity through chaplaincy care, humanitarian support,
                 counseling, peacebuilding, and community transformation.
             </p>
 
-            <!-- SOCIAL MEDIA ICONS -->
-            <div class="mt-6 flex gap-4">
+            <!-- SOCIAL MEDIA -->
+            <div class="mt-8 flex gap-4">
 
                 <!-- Instagram -->
                 <a href="https://www.instagram.com/conacce.ke?igsh=MWtyaXJkZXk4dHJvdg%3D%3D&utm_source=qr"
                    target="_blank"
-                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-pink-600 transition flex items-center justify-center">
+                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-pink-600 transition flex items-center justify-center border border-white/10">
 
                     <svg xmlns="http://www.w3.org/2000/svg"
                          class="w-5 h-5 text-white"
@@ -91,7 +123,7 @@
                 <!-- TikTok -->
                 <a href="https://www.tiktok.com/@conacce.ke?_r=1&_t=ZS-96gtu7aOUIX"
                    target="_blank"
-                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-black transition flex items-center justify-center">
+                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-black transition flex items-center justify-center border border-white/10">
 
                     <svg xmlns="http://www.w3.org/2000/svg"
                          class="w-5 h-5 text-white"
@@ -104,7 +136,7 @@
                 <!-- LinkedIn -->
                 <a href="https://www.linkedin.com/in/conacce-chaplains-57729140b?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
                    target="_blank"
-                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-blue-600 transition flex items-center justify-center">
+                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-sky-600 transition flex items-center justify-center border border-white/10">
 
                     <svg xmlns="http://www.w3.org/2000/svg"
                          class="w-5 h-5 text-white"
@@ -117,7 +149,7 @@
                 <!-- Facebook -->
                 <a href="https://facebook.com/"
                    target="_blank"
-                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-blue-700 transition flex items-center justify-center">
+                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-sky-700 transition flex items-center justify-center border border-white/10">
 
                     <svg xmlns="http://www.w3.org/2000/svg"
                          class="w-5 h-5 text-white"
@@ -130,7 +162,7 @@
                 <!-- YouTube -->
                 <a href="https://youtube.com/"
                    target="_blank"
-                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-red-600 transition flex items-center justify-center">
+                   class="w-11 h-11 rounded-full bg-white/10 hover:bg-red-700 transition flex items-center justify-center border border-white/10">
 
                     <svg xmlns="http://www.w3.org/2000/svg"
                          class="w-6 h-6 text-white"
@@ -141,32 +173,47 @@
                 </a>
 
             </div>
+
         </div>
 
-        <div>
-            <h4 class="font-bold mb-4">Quick Links</h4>
+        <!-- GOLD PANEL -->
+        <div class="md:col-span-2 bg-[#8B6B2E] rounded-3xl p-8 shadow-xl">
 
-            <div class="space-y-2 text-blue-100 text-sm">
-                <p><a href="{% url 'about' %}" class="hover:text-white">About</a></p>
-                <p><a href="{% url 'activities' %}" class="hover:text-white">Activities</a></p>
-                <p><a href="{% url 'gallery' %}" class="hover:text-white">Gallery</a></p>
-                <p><a href="{% url 'blog' %}" class="hover:text-white">Blog</a></p>
+            <div class="grid md:grid-cols-2 gap-10">
+
+                <div>
+                    <h4 class="font-bold mb-4 text-white uppercase tracking-widest">
+                        Quick Links
+                    </h4>
+
+                    <div class="space-y-3 text-white/90 text-sm">
+                        <p><a href="{% url 'about' %}" class="hover:text-sky-200 transition">About</a></p>
+                        <p><a href="{% url 'activities' %}" class="hover:text-sky-200 transition">Activities</a></p>
+                        <p><a href="{% url 'gallery' %}" class="hover:text-sky-200 transition">Gallery</a></p>
+                        <p><a href="{% url 'blog' %}" class="hover:text-sky-200 transition">Blog</a></p>
+                        <p><a href="{% url 'contact' %}" class="hover:text-sky-200 transition">Contact</a></p>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4 text-white uppercase tracking-widest">
+                        Contact
+                    </h4>
+
+                    <div class="space-y-3 text-white/90 text-sm">
+                        <p>info@conacceechaplains.org</p>
+                        <p>+254 722 636 636</p>
+                        <p>Kenya, East Africa</p>
+                    </div>
+                </div>
+
             </div>
-        </div>
 
-        <div>
-            <h4 class="font-bold mb-4">Contact</h4>
-
-            <div class="space-y-2 text-blue-100 text-sm">
-                <p>info@conacceechaplains.org</p>
-                <p>+254 722 636 636</p>
-                <p>Kenya, East Africa</p>
-            </div>
         </div>
 
     </div>
 
-    <div class="border-t border-blue-800 text-center py-5 text-sm text-blue-200 px-6">
+    <div class="border-t border-[#B8860B]/40 text-center py-5 text-sm text-white/70 px-6">
         © 2026 CONACCE Chaplains Kenya. All rights reserved.
         Proudly made and managed by VAAZII and SAJJATECH SOLUTIONS.
     </div>
@@ -192,3 +239,4 @@
 
 </body>
 </html>
+```
