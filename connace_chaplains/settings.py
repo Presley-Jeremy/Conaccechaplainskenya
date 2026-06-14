@@ -25,7 +25,12 @@ SECRET_KEY = 'django-insecure-ft#nezp^2&l89=i-3lo#9aapxn(m$d4$2684iqt9$4^b0%xb6q
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "conaccechaplainskenya.org",
+    "www.conaccechaplainskenya.org",
+    "127.0.0.1",
+    "localhost",
+]
 
 
 # Application definition
@@ -118,10 +123,11 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 STATIC_URL = '/static/'
-
 STATICFILES_DIRS = [
     BASE_DIR / "static",
 ]
+
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 TAILWIND_APP_NAME = 'theme'
 NPM_BIN_PATH = r"C:\Program Files\nodejs\npm.cmd"
