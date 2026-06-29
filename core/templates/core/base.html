@@ -74,23 +74,32 @@
 </main>
 <footer class="bg-black text-white">
 
+    <style>
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 25s linear infinite;
+        }
+
+        .marquee:hover {
+            animation-play-state: paused;
+        }
+    </style>
+
     <div class="max-w-7xl mx-auto px-6 py-14 grid md:grid-cols-4 gap-10 items-start">
 
         <!-- LEFT SIDE -->
         <div class="md:col-span-2">
-
             <div class="flex items-center gap-4">
-                <img
-                    src="{% static 'images/logo.png' %}"
-                    alt="CONACCE Chaplains Kenya Logo"
-                    class="w-16 h-16 object-contain"
-                >
+                <img src="{% static 'images/logo.png' %}" alt="CONACCE Chaplains Kenya Logo" class="w-16 h-16 object-contain">
 
                 <div>
-                    <h3 class="text-2xl font-extrabold text-white">
-                        CONACCE Chaplains Kenya
-                    </h3>
-
+                    <h3 class="text-2xl font-extrabold text-white">CONACCE Chaplains Kenya</h3>
                     <p class="text-[#B8860B] text-sm uppercase tracking-widest font-semibold">
                         Humanitarian • Chaplaincy • Peacebuilding
                     </p>
@@ -104,6 +113,7 @@
                 counseling, peacebuilding, and community transformation.
             </p>
 
+            <!-- SOCIAL MEDIA -->
             <!-- SOCIAL MEDIA -->
             <div class="mt-8 flex gap-4">
 
@@ -176,15 +186,11 @@
 
         </div>
 
-        <!-- GOLD PANEL -->
+   <!-- GOLD PANEL -->
         <div class="md:col-span-2 bg-[#8B6B2E] rounded-3xl p-8 shadow-xl">
-
             <div class="grid md:grid-cols-2 gap-10">
-
                 <div>
-                    <h4 class="font-bold mb-4 text-white uppercase tracking-widest">
-                        Quick Links
-                    </h4>
+                    <h4 class="font-bold mb-4 text-white uppercase tracking-widest">Quick Links</h4>
 
                     <div class="space-y-3 text-white/90 text-sm">
                         <p><a href="{% url 'about' %}" class="hover:text-sky-200 transition">About</a></p>
@@ -196,9 +202,7 @@
                 </div>
 
                 <div>
-                    <h4 class="font-bold mb-4 text-white uppercase tracking-widest">
-                        Contact
-                    </h4>
+                    <h4 class="font-bold mb-4 text-white uppercase tracking-widest">Contact</h4>
 
                     <div class="space-y-3 text-white/90 text-sm">
                         <p>info@conacceechaplains.org</p>
@@ -206,16 +210,49 @@
                         <p>Kenya, East Africa</p>
                     </div>
                 </div>
-
             </div>
-
         </div>
 
     </div>
 
+    <div class="border-t border-[#B8860B]/30 py-10 overflow-hidden">
+
+        <h3 class="text-center text-[#B8860B] uppercase tracking-[0.3em] font-bold mb-8">
+            Our Affiliations & Partners
+        </h3>
+
+        <div class="overflow-hidden">
+            <div class="marquee gap-8">
+
+                <!-- First Set -->
+                <img src="{% static 'images/logo1.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 1">
+                <img src="{% static 'images/logo2.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 2">
+                <img src="{% static 'images/logo3.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 3">
+                <img src="{% static 'images/logo4.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 4">
+                <img src="{% static 'images/logo5.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 5">
+                <img src="{% static 'images/logo6.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 6">
+                <img src="{% static 'images/logo7.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 7">
+                <img src="{% static 'images/logo8.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 8">
+
+                <!-- Duplicate Set -->
+                <img src="{% static 'images/logo1.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 1">
+                <img src="{% static 'images/logo2.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 2">
+                <img src="{% static 'images/logo3.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 3">
+                <img src="{% static 'images/logo4.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 4">
+                <img src="{% static 'images/logo5.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 5">
+                <img src="{% static 'images/logo6.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 6">
+                <img src="{% static 'images/logo7.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 7">
+                <img src="{% static 'images/logo8.png' %}" class="h-20 w-40 object-contain bg-white rounded-xl p-3 shadow-lg" alt="Affiliate Logo 8">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- COPYRIGHT -->
     <div class="border-t border-[#B8860B]/40 text-center py-5 text-sm text-white/70 px-6">
         © 2026 CONACCE Chaplains Kenya. All rights reserved.
-        Proudly made and managed by VAAZII and SAJJATECH SOLUTIONS.
+        Proudly made and managed by <span class="text-[#B8860B] font-semibold">VAAZII</span> and
+        <span class="text-[#B8860B] font-semibold">SAJJATECH SOLUTIONS</span>.
     </div>
 
 </footer>
@@ -239,4 +276,4 @@
 
 </body>
 </html>
-```
+

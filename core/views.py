@@ -1,5 +1,5 @@
 from django.shortcuts import render, get_object_or_404
-from .models import BlogPost, GalleryPhoto, ContactMessage
+from .models import BlogPost, GalleryPhoto, ContactMessage, Activity
 
 def home(request):
     recent_posts = BlogPost.objects.filter(published=True).order_by('-created_at')[:3]
@@ -14,7 +14,10 @@ def about(request):
     return render(request, 'core/about.html')
 
 def activities(request):
-    return render(request, 'core/activities.html')
+    activities = Activity.objects.order_by('-id')
+    return render(request, 'core/activities.html', {
+        'activities': activities
+    })
 
 def blog(request):
     posts = BlogPost.objects.filter(published=True).order_by('-created_at')
