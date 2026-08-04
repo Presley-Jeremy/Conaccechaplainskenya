@@ -1,5 +1,32 @@
 from django.contrib import admin
-from .models import BlogPost, GalleryPhoto, ContactMessage, Activity
+import csv
+from django.http import HttpResponse
+from .models import BlogPost, GalleryPhoto, ContactMessage, Activity, TrainingRegistration
+
+
+@admin.register(TrainingRegistration)
+class TrainingRegistrationAdmin(admin.ModelAdmin):
+    list_display = ('full_name', 'email', 'phone_number', 'location', 'activity', 'created_at')
+    list_filter = ('activity', 'created_at')
+    search_fields = ('full_name', 'email', 'phone_number', 'location')
+    readonly_fields = ('created_at',)
+    ordering = ('-created_at',)
+    actions = ['export_as_csv']
+
+    @admin.action(description="Export Selected Registrations to CSV")
+    def export_as_csv(self, request, queryset):
+        meta = self.model._meta
+        field_names = [field.name for field in meta.fields]
+
+        response = HttpResponse(content_type='text/csv')
+        response['Content-Disposition'] = f'attachment; filename={meta.verbose_name_plural}.csv'
+        writer = csv.writer(response)
+
+        writer.writerow(field_names)
+        for obj in queryset:
+            writer.writerow([getattr(obj, field) for field in field_names])
+
+        return response
 
 
 @admin.register(BlogPost)
